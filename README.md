@@ -8,6 +8,10 @@ Aircraft designer, software engineer and technical author at Canonical, based in
 - [ADAM](https://adam.geoffreynyaga.com): AI productivity companion for ADHD ([code](https://github.com/geoffreynyaga/Adam))
 - [Multipass Run](https://marketplace.visualstudio.com/items?itemName=GeoffreyNyaga.multipass-run): VS Code extension for Multipass virtual machines ([code](https://github.com/geoffreynyaga/multipass-run))
 
-I also contribute to [Multipass](https://github.com/canonical/multipass) and [Ulwazi](https://github.com/canonical/ulwazi).
+**Contributor**
+- [Multipass](https://github.com/canonical/multipass)
+- [Ulwazi](https://github.com/canonical/ulwazi)
+- [Canonical Sphinx Stack](https://github.com/canonical/sphinx-stack)
+- [Canonical Robotics Documentation](https://github.com/canonical/robotics_documentation)
 
 [Website](https://geoffreynyaga.com) · [YouTube](https://www.youtube.com/@KenyanEngineer) · [LinkedIn](https://linkedin.com/in/geoffreynyaga) · [X](https://x.com/geoffreynyaga)
