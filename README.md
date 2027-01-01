@@ -11,6 +11,10 @@ Aircraft designer, software engineer and technical author at Canonical, based in
 - [Multipass Run](https://marketplace.visualstudio.com/items?itemName=GeoffreyNyaga.multipass-run): VS Code extension for Multipass virtual machines ([code](https://github.com/geoffreynyaga/multipass-run))
 - [AngaUTM](https://github.com/geoffreynyaga/ANGA-UTM): open-source Unmanned Traffic Management (UTM) system for drones
 
+**npm Packages**
+- [neuralfoil-ts](https://www.npmjs.com/package/neuralfoil-ts): TypeScript port of NeuralFoil for 2D airfoil predictions
+- [ostrich-mcp](https://www.npmjs.com/package/ostrich-mcp): local MCP server for Ostrich drone study handoff, validation, and revision comparison
+
 **Contributor**
 - [Multipass](https://github.com/canonical/multipass)
 - [Ulwazi](https://github.com/canonical/ulwazi)
