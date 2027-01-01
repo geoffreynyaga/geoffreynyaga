@@ -1,5 +1,7 @@
 ### Hi, I'm Geoffrey 👋
 
+[![Website](https://img.shields.io/website?label=GEOFFREYNYAGA.COM&style=for-the-badge&up_message=GO&url=https%3A%2F%2Fgeoffreynyaga.com)](https://geoffreynyaga.com)
+
 Aircraft designer, software engineer and technical author at Canonical, based in Kenya. I love building geospatial backends with GeoDjango.
 
 **Projects**
